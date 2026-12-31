@@ -23,16 +23,40 @@ Không cần cài đặt, không cần quyền quản trị. Tải về, bấm �
 
 ![Khung chi tiết với ảnh xem trước](images/chi-tiet.png)
 
-## Bắt đầu
+## Tải và mở lần đầu
 
-1. [Tải file exe](https://github.com/Dev-Toan/explorerRust-by-Devtoan2k4/raw/main/explorer-by-devtoan.exe) và đặt vào một thư mục cố định.
-2. Bấm đúp để mở.
+1. [Tải file exe](https://github.com/Dev-Toan/explorerRust-by-Devtoan2k4/raw/main/explorer-by-devtoan.exe).
+2. Chuyển file vào một thư mục cố định, ví dụ `D:\Apps\Explorer by DevToan`. Đừng để trong Downloads vì dễ xóa nhầm.
+3. Bấm đúp để mở.
+4. Nếu Windows hiện "Windows protected your PC", đó là vì ứng dụng chưa có chữ ký số. Nếu bạn tin tưởng file này, bấm **More info → Run anyway**. Muốn chắc chắn hơn, xem [Kiểm tra file tải về](#kiểm-tra-file-tải-về).
+5. Để mở nhanh lần sau: khi ứng dụng đang chạy, bấm chuột phải vào icon của nó trên taskbar rồi chọn **Pin to taskbar**.
 
-Ứng dụng chưa có chữ ký số nên Windows có thể hiện "Windows protected your PC". Nếu bạn tin tưởng file này, bấm **More info → Run anyway**.
+## Cách dùng
+
+**Đi lại giữa các thư mục.** Bấm đúp để mở. Các nút ở góc trái trên là quay lại, tiến tới, lên thư mục cha và làm mới. Có thể gõ thẳng đường dẫn vào ô địa chỉ rồi nhấn `Enter`, kể cả dạng `%TEMP%`.
+
+**Sao chép, đổi tên, xóa.** Bấm chuột phải vào file để mở menu, hoặc dùng [phím tắt](#phím-tắt). Kéo thả file cũng được.
+
+**Dùng nhiều tab.** Bấm `+` hoặc `Ctrl+T` để thêm tab, bấm chuột giữa vào thư mục để mở nó trong tab mới, `Ctrl+W` để đóng.
+
+**Tìm file.** Bấm ô tìm kiếm hoặc `Ctrl+F` rồi gõ:
+
+| Gõ | Kết quả |
+| --- | --- |
+| `tai lieu` | Tên có chứa "tài liệu", không cần gõ dấu |
+| `*.pdf` | Mọi file PDF |
+
+Khi gõ, danh sách lọc ngay trong thư mục đang mở. Nhấn `Enter` để tìm cả trong thư mục con, `Esc` để bỏ tìm.
+
+**Xem chi tiết file.** Bấm nút **Chi tiết** ở góc phải trên, rồi chọn một file. Ứng dụng nhớ lựa chọn này cho lần mở sau. Cửa sổ quá hẹp thì khung tự ẩn, hãy kéo rộng ra.
+
+**Sắp xếp.** Bấm vào tiêu đề cột Tên, Ngày sửa đổi hoặc Kích thước. Bấm lần nữa để đảo thứ tự.
 
 ## Mở mọi thư mục bằng ứng dụng này
 
-Mở PowerShell tại thư mục chứa file exe rồi chạy:
+Bước này không bắt buộc. Làm xong, bấm đúp thư mục ở bất cứ đâu, kể cả ngoài desktop, sẽ mở bằng ứng dụng này.
+
+Trong thư mục chứa file exe, bấm chuột phải vào chỗ trống, chọn **Open in Terminal**, rồi chạy:
 
 ```powershell
 .\explorer-by-devtoan.exe --register
@@ -50,13 +74,27 @@ Hãy chạy `--unregister` **trước khi** xóa hoặc chuyển file exe. Trên
 
 | Phím | Tác dụng |
 | --- | --- |
-| `Alt+←` / `Alt+→` / `Alt+↑` | Quay lại / tiến tới / lên thư mục cha |
+| `Enter` | Mở thư mục hoặc file đang chọn |
+| `Alt+←` hoặc `Backspace` | Quay lại |
+| `Alt+→` / `Alt+↑` | Tiến tới / lên thư mục cha |
+| `Ctrl+L` | Vào ô địa chỉ |
+| `Ctrl+F` | Vào ô tìm kiếm |
+| `Ctrl+T` / `Ctrl+W` | Mở / đóng tab |
+| `Ctrl+Tab` | Sang tab kế tiếp |
+| `Ctrl+A` | Chọn tất cả |
 | `Ctrl+C` / `Ctrl+X` / `Ctrl+V` | Sao chép / cắt / dán |
 | `Ctrl+Shift+N` | Thư mục mới |
 | `F2` | Đổi tên |
 | `Delete` | Xóa vào Thùng rác |
+| `Shift+Delete` | Xóa hẳn, không vào Thùng rác |
 | `F5` | Làm mới |
 | `Alt+Shift+P` | Bật / tắt khung chi tiết |
+
+## Cập nhật và gỡ bỏ
+
+**Cập nhật:** đóng hết cửa sổ của ứng dụng, tải file mới rồi chép đè lên file cũ ở đúng chỗ cũ.
+
+**Gỡ bỏ:** nếu đã chạy `--register` thì chạy `--unregister` trước, sau đó xóa file exe.
 
 ## Yêu cầu
 
@@ -65,11 +103,21 @@ Hãy chạy `--unregister` **trước khi** xóa hoặc chuyển file exe. Trên
 
 ## Kiểm tra file tải về
 
-SHA-256 của `explorer-by-devtoan.exe`:
+Bước này không bắt buộc, dùng để chắc chắn file bạn nhận đúng là file đăng ở đây, không hỏng và không bị ai sửa. Nên làm nếu bạn lấy file từ nơi khác.
+
+Mở Terminal tại thư mục chứa file rồi chạy:
+
+```powershell
+Get-FileHash .\explorer-by-devtoan.exe
+```
+
+Dãy ở cột **Hash** phải trùng với dãy dưới đây (chữ hoa hay thường đều được):
 
 ```
 66706bbdeb2d0814d16d9ebf58485b962cd33daf3c7bebff0ee1d09cd799c6b3
 ```
+
+Nếu khác, hãy xóa file đó và tải lại từ trang này.
 
 ---
 
