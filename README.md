@@ -8,6 +8,8 @@ Viết bằng Rust, vẽ thẳng bằng Win32, không kèm trình duyệt hay fr
 
 Không cần cài đặt, không cần quyền quản trị. Tải về, bấm đúp là dùng.
 
+Gặp lỗi hoặc muốn có thêm tính năng? [Gửi góp ý tại đây](https://gamehub.devtoan.workers.dev/#gop-y=explorer).
+
 ![Tìm kiếm ngay khi gõ, trên nền kính mờ](images/tim-kiem.png)
 
 ## Có gì hay
@@ -119,19 +121,13 @@ Dãy ở cột **Hash** phải trùng với dãy dưới đây (chữ hoa hay th
 
 Nếu khác, hãy xóa file đó và tải lại từ trang này.
 
-## Liên hệ và góp ý
+## Góp ý, báo lỗi và liên hệ
 
-- **Zalo:** [0773332973](https://zalo.me/0773332973)
-- **Mọi góp ý, báo lỗi xin gửi về:** [gamehub.devtoan.workers.dev](https://gamehub.devtoan.workers.dev/)
+### [💬 Gửi góp ý / báo lỗi](https://gamehub.devtoan.workers.dev/#gop-y=explorer)
 
-Cách gửi góp ý trên trang này:
+Bấm vào là form hiện ra ngay, không cần tài khoản. Ghi tiêu đề, mô tả bạn đã làm gì và thấy gì, kèm ảnh chụp màn hình nếu có, rồi bấm **Gửi báo cáo**. Mọi góp ý được chuyển thẳng tới DevToan.
 
-1. Kéo xuống cuối trang, bấm **BÁO LỖI**.
-2. Để nguyên mục "Toàn bộ cổng game DevToanGameHub (lỗi chung)".
-3. Ở ô tiêu đề, ghi `Explorer` ở đầu, ví dụ: `Explorer: không mở được ổ D`.
-4. Mô tả bạn đã làm gì và thấy gì, đính kèm ảnh chụp màn hình nếu có, rồi gửi.
-
-Góp ý sẽ được chuyển thẳng tới DevToan.
+Cần trao đổi trực tiếp: Zalo [0773332973](https://zalo.me/0773332973).
 
 ---
 
