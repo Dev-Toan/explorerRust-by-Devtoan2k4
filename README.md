@@ -119,6 +119,20 @@ Dãy ở cột **Hash** phải trùng với dãy dưới đây (chữ hoa hay th
 
 Nếu khác, hãy xóa file đó và tải lại từ trang này.
 
+## Liên hệ và góp ý
+
+- **Zalo:** [0773332973](https://zalo.me/0773332973)
+- **Mọi góp ý, báo lỗi xin gửi về:** [gamehub.devtoan.workers.dev](https://gamehub.devtoan.workers.dev/)
+
+Cách gửi góp ý trên trang này:
+
+1. Kéo xuống cuối trang, bấm **BÁO LỖI**.
+2. Để nguyên mục "Toàn bộ cổng game DevToanGameHub (lỗi chung)".
+3. Ở ô tiêu đề, ghi `Explorer` ở đầu, ví dụ: `Explorer: không mở được ổ D`.
+4. Mô tả bạn đã làm gì và thấy gì, đính kèm ảnh chụp màn hình nếu có, rồi gửi.
+
+Góp ý sẽ được chuyển thẳng tới DevToan.
+
 ---
 
 © 2026 DevToan. Phần mềm được phát hành dưới dạng file chạy, không kèm mã nguồn.
