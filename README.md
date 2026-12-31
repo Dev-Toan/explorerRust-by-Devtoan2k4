@@ -8,7 +8,7 @@ Viết bằng Rust, vẽ thẳng bằng Win32, không kèm trình duyệt hay fr
 
 Không cần cài đặt, không cần quyền quản trị. Tải về, bấm đúp là dùng.
 
-Gặp lỗi hoặc muốn có thêm tính năng? [Gửi góp ý tại đây](https://gamehub.devtoan.workers.dev/#gop-y=explorer).
+Gặp lỗi hoặc muốn có thêm tính năng? [Gửi góp ý tại đây](https://devtoan2k4.vercel.app/toolhub#gop-y=explorer).
 
 ![Tìm kiếm ngay khi gõ, trên nền kính mờ](images/tim-kiem.png)
 
@@ -123,7 +123,7 @@ Nếu khác, hãy xóa file đó và tải lại từ trang này.
 
 ## Góp ý, báo lỗi và liên hệ
 
-### [💬 Gửi góp ý / báo lỗi](https://gamehub.devtoan.workers.dev/#gop-y=explorer)
+### [💬 Gửi góp ý / báo lỗi](https://devtoan2k4.vercel.app/toolhub#gop-y=explorer)
 
 Bấm vào là form hiện ra ngay, không cần tài khoản. Ghi tiêu đề, mô tả bạn đã làm gì và thấy gì, kèm ảnh chụp màn hình nếu có, rồi bấm **Gửi báo cáo**. Mọi góp ý được chuyển thẳng tới DevToan.
 
