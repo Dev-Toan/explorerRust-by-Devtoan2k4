@@ -18,6 +18,8 @@ Gặp lỗi hoặc muốn có thêm tính năng? [Gửi góp ý tại đây](htt
 - **Nhiều tab** trong một cửa sổ. Bấm chuột giữa vào thư mục để mở tab mới.
 - **Tìm kiếm tức thì**, hiểu tiếng Việt: gõ `tai lieu` là ra `Tài liệu`. Nhấn `Enter` để tìm cả trong thư mục con.
 - **Khung chi tiết**: xem trước ảnh, kích thước, ngày tạo, vị trí mà không cần mở file.
+- **Dung lượng ổ đĩa nhìn là thấy**: This PC hiện thanh đã dùng và số trống còn lại, chuyển đỏ khi ổ sắp đầy.
+- **Hợp với trình duyệt**: bấm "Show in folder" là mở đúng thư mục và chọn sẵn file vừa tải (cần [đặt làm mặc định](#mở-mọi-thư-mục-bằng-ứng-dụng-này)).
 - **Menu chuột phải quen thuộc** của Windows, gồm cả mục của các phần mềm bạn đã cài.
 - **Thanh bên đầy đủ**: Desktop, Downloads, Pictures, This PC, Network, Linux.
 - **Sao chép, kéo thả, xóa vào Thùng rác** hoạt động chung với Explorer của Windows.
@@ -56,7 +58,7 @@ Khi gõ, danh sách lọc ngay trong thư mục đang mở. Nhấn `Enter` để
 
 ## Mở mọi thư mục bằng ứng dụng này
 
-Bước này không bắt buộc. Làm xong, bấm đúp thư mục ở bất cứ đâu, kể cả ngoài desktop, sẽ mở bằng ứng dụng này.
+Bước này không bắt buộc. Làm xong, bấm đúp thư mục ở bất cứ đâu, kể cả ngoài desktop, sẽ mở bằng ứng dụng này. Nút "Show in folder" của trình duyệt cũng vậy.
 
 Trong thư mục chứa file exe, bấm chuột phải vào chỗ trống, chọn **Open in Terminal**, rồi chạy:
 
@@ -116,7 +118,7 @@ Get-FileHash .\explorer-by-devtoan.exe
 Dãy ở cột **Hash** phải trùng với dãy dưới đây (chữ hoa hay thường đều được):
 
 ```
-66706bbdeb2d0814d16d9ebf58485b962cd33daf3c7bebff0ee1d09cd799c6b3
+81f6ca768c7f7dfdf20b2d03584da84780b6157b9a48933c81707e14a36e87dc
 ```
 
 Nếu khác, hãy xóa file đó và tải lại từ trang này.
